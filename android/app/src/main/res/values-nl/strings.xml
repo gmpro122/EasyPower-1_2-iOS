@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Easy Power</string>
+    <string name="subtitle">Je pc, bediend vanaf je telefoon</string>
+
+    <string name="st_nopc">Nog geen pc gekoppeld</string>
+    <string name="tap_scan">Tik om de QR-code op je pc te scannen</string>
+    <string name="st_offline">Pc is uit of niet bereikbaar</string>
+    <string name="tap_wake">Tik om hem aan te zetten</string>
+    <string name="st_waking">Aanzetten…</string>
+    <string name="tap_waking">Wachten op de pc (maximaal 2 minuten). Tik om opnieuw te sturen.</string>
+    <string name="st_online">%1$s staat aan</string>
+    <string name="tap_shutdown">Tik om af te sluiten</string>
+    <string name="tap_paused">Afstandsbediening staat gepauzeerd op de pc</string>
+    <string name="st_shutdown">Afsluiten…</string>
+    <string name="st_restart">Herstarten…</string>
+    <string name="st_sleep">Naar slaapstand…</string>
+    <string name="tap_busy">Een moment geduld</string>
+
+    <string name="section_pc">Computer</string>
+    <string name="pc_none">Niet gekoppeld</string>
+    <string name="pc_linked">Gekoppeld: %1$s (%2$s)</string>
+    <string name="pair_hint">Open Easy Power op je pc en scan de QR-code, of vul de velden hieronder zelf in.</string>
+    <string name="scan_qr">QR-code scannen</string>
+    <string name="pin_hint">Pincode (6 cijfers, zie je pc)</string>
+    <string name="ip_hint">Pc-adres (bijvoorbeeld 192.168.1.20)</string>
+    <string name="mac_hint">MAC-adres (nodig om aan te zetten)</string>
+
+    <string name="btn_restart">Herstarten</string>
+    <string name="btn_sleep">Slaapstand</string>
+    <string name="btn_lock">Vergrendelen</string>
+
+    <string name="confirm_shutdown_t">Pc afsluiten?</string>
+    <string name="confirm_shutdown_m">%1$s wordt over een paar seconden afgesloten.</string>
+    <string name="confirm_restart_t">Pc herstarten?</string>
+    <string name="confirm_restart_m">%1$s wordt over een paar seconden herstart.</string>
+    <string name="yes">Ja</string>
+    <string name="cancel">Annuleren</string>
+
+    <string name="wake_sent">Wekker-signaal verstuurd…</string>
+    <string name="lock_sent">Pc vergrendeld</string>
+    <string name="no_pc">Scan eerst de QR-code op je pc.</string>
+    <string name="no_mac">MAC-adres onbekend. Scan de QR-code opnieuw of typ het MAC-adres.</string>
+    <string name="err_pin">Foute pincode. Scan de QR-code opnieuw of controleer de pincode op je pc.</string>
+    <string name="err_paused">De afstandsbediening is gepauzeerd in de pc-app.</string>
+    <string name="err_disabled">Deze actie staat uit in de pc-app.</string>
+    <string name="err_locked">Te veel foute pogingen. Wacht een minuut.</string>
+    <string name="err_offline">Pc niet bereikbaar. Draait Easy Power erop?</string>
+    <string name="err_generic">Er ging iets mis.</string>
+    <string name="wake_timeout">De pc reageert niet. Controleer de Wake-on-LAN-instellingen (zie de pc-app).</string>
+
+    <string name="bad_qr">Dit is geen Easy Power QR-code.</string>
+    <string name="qr_ok">Pc gekoppeld</string>
+    <string name="scan_failed">De QR-scanner kon niet openen. Typ de gegevens zelf in.</string>
+    <string name="section_theme">Thema</string>
+    <string name="accent">Accentkleur</string>
+    <string name="wol_hint">Aanzetten werkt alleen als Wake-on-LAN op de pc is ingesteld en de pc met een netwerkkabel op hetzelfde netwerk zit als deze telefoon.</string>
+    <string name="settings">Instellingen</string>
+    <string name="back">Terug</string>
+    <string name="section_general">Taal en app</string>
+    <string name="version">Easy Power %1$s</string>
+
+    <string name="timer_title">Slaaptimer</string>
+    <string name="timer_shutdown">Afsluiten</string>
+    <string name="timer_sleep">Slaapstand</string>
+    <string name="min_fmt">%1$d min</string>
+    <string name="timer_other">Andere tijd…</string>
+    <string name="timer_left">%1$s over %2$s</string>
+    <string name="timer_cancel">Timer annuleren</string>
+    <string name="timer_set">Timer gezet: %1$s over %2$d min</string>
+    <string name="timer_cancelled">Timer geannuleerd</string>
+    <string name="timer_dialog_t">%1$s over hoeveel minuten?</string>
+    <string name="timer_dialog_hint">Minuten (1–1440)</string>
+    <string name="timer_bad">Kies 1 tot 1440 minuten.</string>
+    <string name="start">Start</string>
+
+    <string name="media_title">Media</string>
+    <string name="media_prev">Vorige</string>
+    <string name="media_play">Afspelen of pauzeren</string>
+    <string name="media_next">Volgende</string>
+    <string name="vol_down">Zachter</string>
+    <string name="mute">Geluid uit of aan</string>
+    <string name="vol_up">Harder</string>
+
+    <string name="err_nouser">Kan nu niet: er is niemand ingelogd op de pc, of Easy Power draait niet in het systeemvak.</string>
+    <string name="err_update">Werk Easy Power op de pc bij naar de nieuwste versie om dit te gebruiken.</string>
+    <string name="tile_label">Pc aan/uit</string>
+    <string name="tile_on">Aan · tik om af te sluiten</string>
+    <string name="tile_off">Uit · tik om aan te zetten</string>
+    <string name="tile_nopc">Niet gekoppeld · tik om te openen</string>
+    <string name="widget_desc">Zet je pc aan of uit met één tik.</string>
+    <string name="w_on">Aan · tik om af te sluiten</string>
+    <string name="w_off">Uit · tik om aan te zetten</string>
+    <string name="w_waking">Aanzetten…</string>
+    <string name="w_shutting">Afsluiten…</string>
+    <string name="w_checking">Even kijken…</string>
+    <string name="w_nopc">Tik om je pc te koppelen</string>
+</resources>

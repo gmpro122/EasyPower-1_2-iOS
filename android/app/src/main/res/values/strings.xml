@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Easy Power</string>
+    <string name="subtitle">Your PC, controlled from your phone</string>
+
+    <string name="st_nopc">No PC linked yet</string>
+    <string name="tap_scan">Tap to scan the QR code on your PC</string>
+    <string name="st_offline">PC is off or unreachable</string>
+    <string name="tap_wake">Tap to turn it on</string>
+    <string name="st_waking">Turning on…</string>
+    <string name="tap_waking">Waiting for the PC (up to 2 minutes). Tap to send again.</string>
+    <string name="st_online">%1$s is on</string>
+    <string name="tap_shutdown">Tap to shut down</string>
+    <string name="tap_paused">Remote control is paused on the PC</string>
+    <string name="st_shutdown">Shutting down…</string>
+    <string name="st_restart">Restarting…</string>
+    <string name="st_sleep">Going to sleep…</string>
+    <string name="tap_busy">One moment please</string>
+
+    <string name="section_pc">Computer</string>
+    <string name="pc_none">Not linked</string>
+    <string name="pc_linked">Linked: %1$s (%2$s)</string>
+    <string name="pair_hint">On your PC open Easy Power and scan the QR code, or fill in the fields below by hand.</string>
+    <string name="scan_qr">Scan QR code</string>
+    <string name="pin_hint">PIN (6 digits, shown on your PC)</string>
+    <string name="ip_hint">PC address (for example 192.168.1.20)</string>
+    <string name="mac_hint">MAC address (needed to turn on)</string>
+
+    <string name="btn_restart">Restart</string>
+    <string name="btn_sleep">Sleep</string>
+    <string name="btn_lock">Lock</string>
+
+    <string name="confirm_shutdown_t">Shut down PC?</string>
+    <string name="confirm_shutdown_m">%1$s will shut down in a few seconds.</string>
+    <string name="confirm_restart_t">Restart PC?</string>
+    <string name="confirm_restart_m">%1$s will restart in a few seconds.</string>
+    <string name="yes">Yes</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="wake_sent">Wake-up signal sent…</string>
+    <string name="lock_sent">PC locked</string>
+    <string name="no_pc">Scan the QR code on your PC first.</string>
+    <string name="no_mac">MAC address unknown. Scan the QR code again or type the MAC address.</string>
+    <string name="err_pin">Wrong PIN. Scan the QR code again or check the PIN on your PC.</string>
+    <string name="err_paused">Remote control is paused in the PC app.</string>
+    <string name="err_disabled">This action is switched off in the PC app.</string>
+    <string name="err_locked">Too many wrong attempts. Wait a minute.</string>
+    <string name="err_offline">Cannot reach the PC. Is Easy Power running on it?</string>
+    <string name="err_generic">Something went wrong.</string>
+    <string name="wake_timeout">The PC did not respond. Check the Wake-on-LAN settings (see the PC app).</string>
+
+    <string name="bad_qr">This is not an Easy Power QR code.</string>
+    <string name="qr_ok">PC linked</string>
+    <string name="scan_failed">Could not open the QR scanner. Please type the details by hand.</string>
+    <string name="section_theme">Theme</string>
+    <string name="accent">Accent colour</string>
+    <string name="wol_hint">Turning on only works when Wake-on-LAN is set up on the PC and the PC is connected with a network cable to the same network as this phone.</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="section_general">Language and app</string>
+    <string name="version">Easy Power %1$s</string>
+
+    <string name="timer_title">Sleep timer</string>
+    <string name="timer_shutdown">Shut down</string>
+    <string name="timer_sleep">Sleep</string>
+    <string name="min_fmt">%1$d min</string>
+    <string name="timer_other">Other time…</string>
+    <string name="timer_left">%1$s in %2$s</string>
+    <string name="timer_cancel">Cancel timer</string>
+    <string name="timer_set">Timer set: %1$s in %2$d min</string>
+    <string name="timer_cancelled">Timer cancelled</string>
+    <string name="timer_dialog_t">%1$s in how many minutes?</string>
+    <string name="timer_dialog_hint">Minutes (1–1440)</string>
+    <string name="timer_bad">Choose 1 to 1440 minutes.</string>
+    <string name="start">Start</string>
+
+    <string name="media_title">Media</string>
+    <string name="media_prev">Previous</string>
+    <string name="media_play">Play or pause</string>
+    <string name="media_next">Next</string>
+    <string name="vol_down">Volume down</string>
+    <string name="mute">Mute or unmute</string>
+    <string name="vol_up">Volume up</string>
+
+    <string name="err_nouser">Not possible right now: nobody is signed in on the PC, or Easy Power is not running in the system tray.</string>
+    <string name="err_update">Update Easy Power on the PC to the latest version for this.</string>
+    <string name="tile_label">PC power</string>
+    <string name="tile_on">On · tap to shut down</string>
+    <string name="tile_off">Off · tap to turn on</string>
+    <string name="tile_nopc">Not linked · tap to open</string>
+    <string name="widget_desc">Turn your PC on or off with one tap.</string>
+    <string name="w_on">On · tap to shut down</string>
+    <string name="w_off">Off · tap to turn on</string>
+    <string name="w_waking">Turning on…</string>
+    <string name="w_shutting">Shutting down…</string>
+    <string name="w_checking">Checking…</string>
+    <string name="w_nopc">Tap to link your PC</string>
+</resources>

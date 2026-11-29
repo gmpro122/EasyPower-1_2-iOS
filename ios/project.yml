@@ -1,0 +1,38 @@
+name: EasyPower
+options:
+  bundleIdPrefix: nl.easypower
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  EasyPower:
+    type: application
+    platform: iOS
+    sources:
+      - EasyPower
+    info:
+      path: EasyPower/Info.plist
+      properties:
+        CFBundleDisplayName: Easy Power
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, nl]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSLocalNetworkUsageDescription: "Easy Power praat met je pc op je eigen netwerk om hem aan of uit te zetten."
+        NSCameraUsageDescription: "De camera wordt alleen gebruikt om de QR-code in de pc-app te scannen."
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: nl.easypower.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
