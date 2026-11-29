@@ -1,0 +1,25 @@
+name: Build iOS
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  ios-ipa:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Build unsigned IPA
+        working-directory: ios
+        run: |
+          xcodegen generate
+          xcodebuild -project EasyPower.xcodeproj -scheme EasyPower -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/EasyPower.app Payload/
+          zip -qr EasyPower.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Easy-Power-ipa
+          path: ios/EasyPower.ipa
